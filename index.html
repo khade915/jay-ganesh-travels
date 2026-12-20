@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jay Ganesh Travels — Agency Desk</title>
+  <meta name="description" content="Jay Ganesh Travels — bookings, bills and fleet packages in one tidy desk.">
+  <meta name="theme-color" content="#f5f2eb">
+  <meta name="color-scheme" content="light">
+  <meta name="application-name" content="Jay Ganesh Travels">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Jay Ganesh Travels">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/img/apple-touch-icon.png">
+  <!-- iPhone 15 / 15 Pro (393 x 852 @3x) launch screens -->
+  <link rel="apple-touch-startup-image" href="assets/img/splash-1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/img/splash-2556x1179.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <!-- iPhone 15 Plus / 15 Pro Max (430 x 932 @3x) launch screens -->
+  <link rel="apple-touch-startup-image" href="assets/img/splash-1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)">
+  <link rel="apple-touch-startup-image" href="assets/img/splash-2796x1290.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: landscape)">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="assets/css/views.css">
+</head>
+<body>
+  <a class="skip-link" href="#app">Skip to content</a>
+
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar" aria-label="Primary navigation">
+      <div class="sidebar-head">
+        <a class="brand" href="#/overview" aria-label="Jay Ganesh Travels — home">
+          <img class="brand-logo" src="assets/img/logo.png" alt="Jay Ganesh Travels" width="720" height="429">
+        </a>
+        <button class="icon-btn sidebar-close" id="sidebarClose" type="button" aria-label="Close navigation">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+
+      <nav class="nav" aria-label="Main menu">
+        <p class="nav-label">Workspace</p>
+        <a class="nav-link" href="#/overview" data-nav="overview">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+          <span>Overview</span>
+        </a>
+        <a class="nav-link" href="#/new-bill" data-nav="new-bill">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M12 18v-6M9 15h6"/></svg>
+          <span>New bill</span>
+        </a>
+        <a class="nav-link" href="#/new-booking" data-nav="new-booking">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 11h18M12 14v5M9.5 16.5h5"/></svg>
+          <span>New booking</span>
+        </a>
+        <a class="nav-link" href="#/add-car" data-nav="add-car">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M3 17v-4l2-5a2 2 0 0 1 2-1.2h10a2 2 0 0 1 1.9 1.2l2.1 5v4h-2M7 17a2 2 0 1 0 4 0M13 17a2 2 0 1 0 4 0"/><path d="M3.5 13h17"/></svg>
+          <span>Add car</span>
+        </a>
+
+        <p class="nav-label nav-label-2">Records</p>
+        <a class="nav-link" href="#/bills" data-nav="bills">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-2.5-1.5L14 21l-2-1.5L10 21l-2.5-1.5L5 21V3Z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>
+          <span>Bills</span>
+          <span class="nav-count" id="count-bills">0</span>
+        </a>
+        <a class="nav-link" href="#/bookings" data-nav="bookings">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5Z"/><path d="M8 3v4M16 3v4M8 11h8M8 15h5"/></svg>
+          <span>Bookings</span>
+          <span class="nav-count" id="count-bookings">0</span>
+        </a>
+        <a class="nav-link" href="#/fleet" data-nav="fleet">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V9l2-4h14l2 4v7a1 1 0 0 1-1 1h-2M6 17H4a1 1 0 0 1-1-1M8 17a2 2 0 1 0 4 0M14 17a2 2 0 1 0 4 0M18 17h-2M10 17h4M3 10h18"/></svg>
+          <span>Fleet &amp; cars</span>
+          <span class="nav-count" id="count-cars">0</span>
+        </a>
+        <a class="nav-link" href="#/history" data-nav="history">
+          <svg class="icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3.5 2"/></svg>
+          <span>History</span>
+          <span class="nav-count" id="count-history">0</span>
+        </a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="sidebar-note">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></svg>
+          <p><strong>Saved on this device</strong>Every bill, booking and car stays right here in your browser.</p>
+        </div>
+        <div class="sidebar-profile">
+          <span class="avatar" aria-hidden="true">SK</span>
+          <div>
+            <strong>Shubham R Khade</strong>
+            <small>Owner · Jay Ganesh Travels</small>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <div class="sidebar-scrim" id="sidebarScrim" hidden></div>
+
+    <div class="workspace">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false">
+            <svg class="icon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="#/overview">Workspace</a>
+            <span class="crumb-sep" aria-hidden="true">/</span>
+            <span id="crumbCurrent">Overview</span>
+          </nav>
+        </div>
+        <div class="topbar-right">
+          <span class="date-chip">
+            <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M16 3v4M8 3v4M3 11h18"/></svg>
+            <span id="topbarDate"></span>
+          </span>
+          <div class="topbar-profile">
+            <span class="avatar avatar-sm" aria-hidden="true">SK</span>
+            <div>
+              <strong>Shubham R Khade</strong>
+              <small>Owner</small>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="main" id="app" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modalRoot"></div>
+  <div class="toast-stack" id="toastStack" role="status" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div style="padding:24px;font-family:sans-serif">Jay Ganesh Travels needs JavaScript enabled to manage bills, bookings and cars.</div>
+  </noscript>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/form-helpers.js"></script>
+  <script src="assets/vendor/html-to-image.min.js"></script>
+  <script src="assets/vendor/jspdf.umd.min.js"></script>
+  <script src="assets/js/pdf-assets.js"></script>
+  <script src="assets/js/invoice.js"></script>
+  <script src="assets/js/forms-bill.js"></script>
+  <script src="assets/js/forms-booking.js"></script>
+  <script src="assets/js/forms-car.js"></script>
+  <script src="assets/js/pages-overview.js"></script>
+  <script src="assets/js/pages-bills.js"></script>
+  <script src="assets/js/pages-bookings.js"></script>
+  <script src="assets/js/pages-fleet.js"></script>
+  <script src="assets/js/pages-history.js"></script>
+  <script src="assets/js/boot.js"></script>
+</body>
+</html>
